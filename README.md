@@ -38,7 +38,3 @@ I’m a full-stack software engineer with 4+ years of experience building web ap
 | Full-Stack Developer | Aug 2024 – Dec 2024 |
 | Frontend Developer | Apr 2022 – Aug 2024 |
 | Software Engineer Intern | Jan 2022 – Mar 2022 |
-
-## Public code
-
-The [quotation builder](https://github.com/fitimmustafa/generate-report) is a Next.js app with configurable product line items, browser storage and PDF export.
