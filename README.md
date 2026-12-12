@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I’m Fitim Mustafa</h1>
 
-<p align="center"><strong>Full-Stack Software Engineer at Cohax</strong></p>
+<p align="center"><strong>Full-Stack Software Engineer</strong></p>
 
 <p align="center">
   <a href="https://www.fitim.dev/">Portfolio</a> ·
@@ -30,7 +30,7 @@ I’m a full-stack software engineer with 4+ years of experience building web ap
 | AI integrations | OpenAI, Anthropic, OpenRouter; structured extraction, schema validation, human review, fallbacks |
 | Testing and delivery | Vitest, Jest, Playwright, GitHub Actions, Docker |
 
-## Experience at Cohax
+## Experience
 
 | Role | Dates |
 | --- | --- |
