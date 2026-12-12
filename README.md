@@ -17,7 +17,7 @@ I’m a Full-Stack Software Engineer with 4+ years of experience building web ap
 | AI-Powered Consultancy Management Platform | Built an AI CV import: a model extracts a CV into structured fields, a schema validates them, and a person compares the changes before a consultant profile is updated. Added AI-drafted CVs for a client project and scheduled PDF, Excel and CSV client reports. |
 | Real Estate SaaS & Multi-Tenant CRM · eBlej24 ([eblej24.com](https://eblej24.com)) | Built AI listing descriptions from property data and photos, and added validation and a rule-based fallback to the AI search. Built agency lead collaboration and matching, with agency and role checks on CRM operations. |
 | Digital Learning & Assessment Platform | Built the application backend from scratch with NestJS, Prisma and PostgreSQL: sign-in, device sessions, Paysera payments and progress sync. Redesigned the mobile study and test screens. |
-| Influencer Marketing & Campaign Management Platform · Influenceri | Built the campaign backend: request and bill state transitions, permissions, and an outbox so failed emails can be retried. |
+| Influencer Marketing & Campaign Management Platform · Influenceri | Built the campaign backend: request and bill state transitions, permissions, Google sign-in, and an outbox so failed emails can be retried. |
 
 [Read the case studies](https://www.fitim.dev/#work)
 
@@ -25,10 +25,11 @@ I’m a Full-Stack Software Engineer with 4+ years of experience building web ap
 
 | Area | Technologies |
 | --- | --- |
-| Frontend | TypeScript, React, Next.js, Vite, TanStack Query, Tailwind CSS |
-| Backend and data | Node.js, NestJS, tRPC, PostgreSQL, PostGIS, Prisma, Drizzle |
-| AI integrations | OpenAI, Anthropic, OpenRouter; structured extraction, schema validation, human review, fallbacks |
-| Testing and delivery | Vitest, Jest, Playwright, GitHub Actions, Docker |
+| Frontend | TypeScript, React, Next.js, Svelte, Vite, Tailwind CSS, Storybook |
+| State and forms | TanStack Query, Zustand, Redux Toolkit, React Context API, React Hook Form, Zod |
+| Backend and data | Node.js, NestJS, tRPC, REST, WebSockets, PostgreSQL, PostGIS, Prisma, Drizzle, Redis |
+| AI integrations | OpenAI, Anthropic, OpenRouter, Groq, Ollama; structured outputs, schema validation, RAG, human review, fallbacks |
+| Testing and delivery | Vitest, Jest, Playwright, GitHub Actions, Docker, Cloudflare |
 
 ## Experience · Cohax L.L.C.
 
